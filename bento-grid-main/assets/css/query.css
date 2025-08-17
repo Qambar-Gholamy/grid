@@ -1,0 +1,137 @@
+/* for below 1088px */
+/*  */
+@media (max-width: 74em) {
+  html {
+    font-size: 50%;
+  }
+}
+
+@media (max-width: 64em) {
+  html {
+    font-size: 46%;
+  }
+}
+/* 
+@media (max-width: 51em) {
+  .box {
+    padding: 1.2rem;
+    border-radius: 1rem;
+  }
+
+  .box-1 {
+    padding: 3.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .box-1 h1 {
+    font-size: 3.2rem;
+  }
+
+  .box h2 {
+    font-size: 2.4rem;
+  }
+
+  .box-3 h2 {
+    margin-top: 20%;
+  }
+  .box-3 img {
+    bottom: -5%;
+  }
+} */
+
+@media (max-width: 51em) {
+  .container {
+    margin: 3.2rem;
+    display: flex;
+    gap: 2.4rem;
+    flex-direction: column;
+  }
+
+  .box-1 {
+    padding: 4.8rem;
+  }
+
+  .box-1 h1 {
+    font-size: 7.2rem;
+  }
+
+  .box-2 h2 {
+    margin-top: 30%;
+  }
+
+  .box-3 h2 {
+    margin-bottom: 40%;
+  }
+
+  .box-3 img {
+    bottom: -50%;
+  }
+
+  .box-4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .box-4 p {
+    width: 50;
+    font-size: 2.4rem;
+    margin-top: 70%;
+  }
+
+  .box-4 img {
+    right: 14rem;
+    height: auto;
+    width: 60%;
+  }
+
+  .box-5 {
+    flex-direction: column;
+  }
+
+  .box-5 h2 {
+    text-align: center;
+    font-size: 4.8rem;
+    line-height: 4rem;
+    padding: 4.8rem;
+    margin-top: 3.2rem;
+  }
+
+  .box-6 {
+    display: block;
+  }
+
+  .box-6 h2 {
+    font-size: 6.4rem;
+  }
+
+  .box-6 p {
+    font-size: 3.2rem;
+  }
+
+  .box-6 img {
+    width: 50%;
+  }
+
+  .box-7 img {
+    margin-bottom: 2.4rem;
+  }
+
+  .box-7 img {
+    width: 50%;
+  }
+
+  .box-7 img {
+    height: auto;
+    width: 50%;
+  }
+}
+
+@media (max-width: 26em) {
+  html {
+    font-size: 35%;
+  }
+}
